@@ -6,6 +6,13 @@ All notable changes to FlowMessagePassingRules.jl are documented here. The forma
 
 ## [Unreleased]
 
+### Fixed
+
+- The documentation builds again. MessagePassingRulesApproximations 1.1 moved its code into
+  `ExpectationApproximations.MPRACompat` and re-exports it, and its published inventory lists
+  the names under that module. The links to `Linearization`, `Unscented` and
+  `unscented_statistics` now name them there, as `ExpectationApproximations.MPRACompat.<name>`.
+
 ## [1.0.1] - 2026-12-07
 
 ### Fixed
