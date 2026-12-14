@@ -28,11 +28,11 @@ normal message on the other edge and returning a multivariate normal:
 - towards `out`, the message on `in` pushed forwards through ``f``;
 - towards `in`, the message on `out` pulled back through ``f^{-1}``.
 
-Under [`Linearization`](@extref MessagePassingRulesApproximations.Linearization) the model's own
+Under [`Linearization`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.Linearization) the model's own
 Jacobian ``J`` gives ``\mathcal{N}(f(\mu), J \Sigma J^\top)``; the rules take
 `MvNormalMeanCovariance`, `MvNormalMeanPrecision` and `MvNormalWeightedMeanPrecision`, and
 return an `MvNormalMeanCovariance` for the first and an `MvNormalMeanPrecision` for the others. Under
-[`Unscented`](@extref MessagePassingRulesApproximations.Unscented) the sigma points give the
+[`Unscented`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.Unscented) the sigma points give the
 moments; the rules take any multivariate normal and return an `MvNormalMeanCovariance`.
 
 The node has no marginal rule, since the marginal of `in` is the product of its two messages, and
@@ -72,9 +72,9 @@ it. A model using the node must give it; the node has no default algorithm.
 
 # Keywords
 
-- `method`: [`Linearization`](@extref MessagePassingRulesApproximations.Linearization)`()`,
+- `method`: [`Linearization`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.Linearization)`()`,
   which uses the model's own Jacobians, or
-  [`Unscented`](@extref MessagePassingRulesApproximations.Unscented), which uses sigma points.
+  [`Unscented`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.Unscented), which uses sigma points.
   `Unscented()` takes its dimension from each input; `Unscented(dim)` fixes it, and a rule throws
   a `DimensionMismatch` when `dim` is not the model's dimension. Default `Linearization()`.
 
@@ -109,8 +109,8 @@ getmodel(algo::FlowApproximation) = algo.model
     FlowMessagePassingRules.getmethod(algo::FlowApproximation)
 
 The method of a [`FlowApproximation`](@ref), a
-[`Linearization`](@extref MessagePassingRulesApproximations.Linearization) or an
-[`Unscented`](@extref MessagePassingRulesApproximations.Unscented). Public, not exported: call it
+[`Linearization`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.Linearization) or an
+[`Unscented`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.Unscented). Public, not exported: call it
 qualified.
 """
 getmethod(algo::FlowApproximation) = algo.method

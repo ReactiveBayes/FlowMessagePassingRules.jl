@@ -7,7 +7,7 @@
     FlowLinearization
 
 The type of a [`FlowApproximation`](@ref) whose method is
-[`Linearization`](@extref MessagePassingRulesApproximations.Linearization), the `algorithm` the
+[`Linearization`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.Linearization), the `algorithm` the
 linearisation rules are declared under.
 """
 const FlowLinearization = FlowApproximation{<:AbstractCompiledFlowModel, <:Linearization}
@@ -16,7 +16,7 @@ const FlowLinearization = FlowApproximation{<:AbstractCompiledFlowModel, <:Linea
     FlowUnscented
 
 The type of a [`FlowApproximation`](@ref) whose method is
-[`Unscented`](@extref MessagePassingRulesApproximations.Unscented), the `algorithm` the unscented
+[`Unscented`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.Unscented), the `algorithm` the unscented
 rules are declared under.
 """
 const FlowUnscented = FlowApproximation{<:AbstractCompiledFlowModel, <:Unscented}
@@ -95,7 +95,7 @@ The normal of `f(model, x)` for `x ~ N(μ, Σ)` by the unscented transform, `f` 
 [`FlowMessagePassingRules.forward`](@ref) or [`FlowMessagePassingRules.backward`](@ref). The
 sigma points are placed along the rows of the symmetric square root of `(L + λ) Σ`, not along a
 Cholesky factor as
-[`unscented_statistics`](@extref MessagePassingRulesApproximations.unscented_statistics) places
+[`unscented_statistics`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.unscented_statistics) places
 them: both are exact for an affine flow, and they differ for a nonlinear one.
 """
 function flow_unscented_statistics(f, model, method, μ, Σ)

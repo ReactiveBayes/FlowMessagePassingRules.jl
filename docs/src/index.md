@@ -63,8 +63,8 @@ multivariate normal and return an `MvNormalMeanCovariance`. No rule reads a
 The node's [algorithm](@extref MessagePassingRulesBase glossary-algorithm),
 [`FlowApproximation`](@ref)`(model; method = Linearization())`, carries the
 [`CompiledFlowModel`](@ref) and the method,
-[`Linearization`](@extref MessagePassingRulesApproximations.Linearization)`()` or
-[`Unscented`](@extref MessagePassingRulesApproximations.Unscented)`()`. A model must name it for
+[`Linearization`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.Linearization)`()` or
+[`Unscented`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.Unscented)`()`. A model must name it for
 every `Flow` node: the node has no default algorithm, so under
 [`DefaultAlgorithm`](@extref MessagePassingRulesBase.DefaultAlgorithm) no rule exists. The node
 declares no [dependencies](@extref MessagePassingRulesBase glossary-dependencies), so each rule
@@ -128,7 +128,7 @@ true
 - No average energy, as for every deterministic node, and a free energy only as good as the
   linearisation or the unscented transform behind the messages.
 - The model's parameters are fixed once compiled: the node does not learn them.
-- Under [`Linearization`](@extref MessagePassingRulesApproximations.Linearization), the rules for a message in precision form evaluate the Jacobian at the
+- Under [`Linearization`](@extref MessagePassingRulesApproximations ExpectationApproximations.MPRACompat.Linearization), the rules for a message in precision form evaluate the Jacobian at the
   message's mean read as a point on the other side of the flow, where the covariance form
   evaluates it at the mean itself: the two forms agree for a two-dimensional model of one
   coupling layer, and differ in general for a nonlinear flow.
