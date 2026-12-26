@@ -32,3 +32,12 @@ import Pkg; Pkg.add("FlowMessagePassingRules")
   must be selected by some test. `make test test_args="name:rules"` selects items by tag, by
   name or by file; `make help` lists the other targets.
 - Julia 1.10 or later. MIT licence.
+
+## Credits
+
+`Flow`, its flow models and its layers are Bart van Erp's
+([@bartvanerp](https://github.com/bartvanerp)), first implemented in ReactiveMP in
+[ReactiveMP.jl#48](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/48) and described in [1].
+
+1. B. van Erp and B. de Vries, "Hybrid inference with invertible neural networks in factor graphs,"
+   30th European Signal Processing Conference (EUSIPCO), 2022, pp. 1397–1401.

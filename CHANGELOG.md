@@ -6,6 +6,11 @@ All notable changes to FlowMessagePassingRules.jl are documented here. The forma
 
 ## [Unreleased]
 
+### Added
+
+- A credits section in the README and the documentation: the node is Bart van Erp's, with
+  its paper.
+
 ### Fixed
 
 - The documentation builds again. MessagePassingRulesApproximations 1.1 moved its code into
@@ -27,7 +32,7 @@ All notable changes to FlowMessagePassingRules.jl are documented here. The forma
 
 The first release: the Flow node, an invertible transformation, with its flow models and layers, developed in the
 [ReactiveMP](https://github.com/ReactiveBayes/ReactiveMP.jl) repository, whose history this
-repository keeps.
+repository keeps from the port to ReactiveMP 7 on; the earlier history is in ReactiveMP.
 
 [Unreleased]: https://github.com/ReactiveBayes/FlowMessagePassingRules.jl/compare/v1.0.1...HEAD
 [1.0.1]: https://github.com/ReactiveBayes/FlowMessagePassingRules.jl/compare/v1.0.0...v1.0.1
