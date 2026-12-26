@@ -133,6 +133,15 @@ true
   evaluates it at the mean itself: the two forms agree for a two-dimensional model of one
   coupling layer, and differ in general for a nonlinear flow.
 
+## Credits
+
+`Flow`, its flow models and its layers are Bart van Erp's
+([@bartvanerp](https://github.com/bartvanerp)), first implemented in ReactiveMP in
+[ReactiveMP.jl#48](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/48) and described in [1].
+
+1. B. van Erp and B. de Vries, "Hybrid inference with invertible neural networks in factor graphs,"
+   30th European Signal Processing Conference (EUSIPCO), 2022, pp. 1397–1401.
+
 ## API
 
 The node and its algorithm, and the algorithm's accessors, called qualified:
